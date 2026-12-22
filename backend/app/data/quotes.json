@@ -1,0 +1,25 @@
+[
+  {
+    "id": "q-001",
+    "rfq_id": "rfq-005",
+    "created_at": "2026-12-05T13:20:00",
+    "bom": [
+      {"part_no": "SM-142-220", "name": "Servo Motor 2.2kW / 3000rpm", "qty": 1, "unit_cost": 420.00, "rationale": "Matches confirmed spec from prior call."},
+      {"part_no": "GB-RA-15-080", "name": "Right-Angle Gearbox Housing, ratio 15:1, size 080", "qty": 1, "unit_cost": 560.00, "rationale": "Confirmed ratio 15:1 per customer email."},
+      {"part_no": "SH-025-H7-STD", "name": "Output Shaft, Ø25mm h7, standard keyway", "qty": 1, "unit_cost": 48.00, "rationale": "Standard shaft for this housing size."},
+      {"part_no": "BRG-6205-2RS", "name": "Ball Bearing 6205-2RS", "qty": 2, "unit_cost": 9.50, "rationale": "Standard bearing pair for the output shaft."},
+      {"part_no": "SEAL-25X40X7", "name": "Rotary Shaft Seal 25x40x7", "qty": 1, "unit_cost": 4.20, "rationale": "IP65 sealing for the output shaft."},
+      {"part_no": "HWK-STD-080", "name": "Hardware Kit, size 080", "qty": 1, "unit_cost": 14.00, "rationale": "Standard mounting hardware set."}
+    ],
+    "labor_cost_per_unit": 45.00,
+    "margin_pct": 20.0,
+    "lead_time_weeks": 5,
+    "ai_notes": [],
+    "customer_email_draft": "Dear Elena,\n\nThank you for confirming the scope for the bottling line drive upgrade. Please find attached our quotation for 12x servo motor and gearbox sets at ratio 15:1, matching the specification from our call.\n\nThe attached quote covers full pricing and a lead time of 5 weeks. Please let us know if you have any questions or would like to proceed.\n\nBest regards,\n[Your name]",
+    "order_quantity": 12,
+    "material_cost_per_unit": 1065.20,
+    "subtotal": 13322.40,
+    "total": 16653.00,
+    "status": "sent"
+  }
+]

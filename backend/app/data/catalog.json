@@ -1,0 +1,22 @@
+[
+  {"part_no": "SM-060-040", "name": "Servo Motor 0.4kW / 3000rpm", "category": "Servo Motors", "spec": "0.4 kW compact servo motor, 3000 rpm nominal, 230V, IP65", "unit_cost": 180.0, "lead_time_days": 10},
+  {"part_no": "SM-142-115", "name": "Servo Motor 1.5kW / 3000rpm", "category": "Servo Motors", "spec": "1.5 kW servo motor, 3000 rpm nominal, 230V, IP65", "unit_cost": 310.0, "lead_time_days": 10},
+  {"part_no": "SM-142-220", "name": "Servo Motor 2.2kW / 3000rpm", "category": "Servo Motors", "spec": "2.2 kW servo motor, 3000 rpm nominal, 230V, IP65", "unit_cost": 420.0, "lead_time_days": 10},
+  {"part_no": "SM-180-400", "name": "Servo Motor 4.0kW / 1500rpm", "category": "Servo Motors", "spec": "4.0 kW servo motor, 1500 rpm nominal, 400V, IP65", "unit_cost": 690.0, "lead_time_days": 14},
+  {"part_no": "GB-PL-20-040", "name": "Planetary Gearbox, ratio 20:1, size 040", "category": "Gearboxes", "spec": "Compact planetary gearbox, ratio 20:1, backlash < 1 arcmin, max input 4000rpm", "unit_cost": 310.0, "lead_time_days": 18},
+  {"part_no": "GB-RA-15-080", "name": "Right-Angle Gearbox Housing, ratio 15:1, size 080", "category": "Gearboxes", "spec": "Ratio 15:1, max input 3000rpm, EN-GJL-250 cast iron housing, IP65", "unit_cost": 560.0, "lead_time_days": 14},
+  {"part_no": "GB-RA-20-080", "name": "Right-Angle Gearbox Housing, ratio 20:1, size 080", "category": "Gearboxes", "spec": "Ratio 20:1, max input 1800rpm, EN-GJL-250 cast iron housing, IP65", "unit_cost": 610.0, "lead_time_days": 14},
+  {"part_no": "SH-025-H7-STD", "name": "Output Shaft, Ø25mm h7, standard keyway", "category": "Shafts", "spec": "Ø25h7, 8x4mm keyway per DIN 6885, case-hardened steel", "unit_cost": 48.0, "lead_time_days": 7},
+  {"part_no": "SH-030-H7-STD", "name": "Output Shaft, Ø30mm h7, standard keyway", "category": "Shafts", "spec": "Ø30h7, 8x4mm keyway per DIN 6885, case-hardened steel", "unit_cost": 55.0, "lead_time_days": 7},
+  {"part_no": "BRG-6205-2RS", "name": "Ball Bearing 6205-2RS", "category": "Bearings", "spec": "Sealed deep-groove ball bearing, 25x52x15mm", "unit_cost": 9.5, "lead_time_days": 3},
+  {"part_no": "BRG-6206-2RS", "name": "Ball Bearing 6206-2RS", "category": "Bearings", "spec": "Sealed deep-groove ball bearing, 30x62x16mm", "unit_cost": 11.0, "lead_time_days": 3},
+  {"part_no": "SEAL-25X40X7", "name": "Rotary Shaft Seal 25x40x7", "category": "Seals", "spec": "NBR rotary shaft seal, IP65 rated", "unit_cost": 4.2, "lead_time_days": 3},
+  {"part_no": "FL-B5-080-STD", "name": "Flange Adapter B5, size 080, standard bolt circle", "category": "Flanges", "spec": "B5 flange, PCD 100mm, 4x M8 holes", "unit_cost": 36.0, "lead_time_days": 7},
+  {"part_no": "FL-B5-080-CUSTOM", "name": "Flange Adapter B5, size 080, custom bolt circle", "category": "Flanges", "spec": "B5 flange, custom PCD machined to drawing spec, requires engineering review", "unit_cost": 95.0, "lead_time_days": 21},
+  {"part_no": "CPL-JAW-25", "name": "Jaw Coupling, bore 25mm", "category": "Couplings", "spec": "Flexible jaw coupling, NBR insert, 25mm bore", "unit_cost": 22.0, "lead_time_days": 5},
+  {"part_no": "HWK-STD-080", "name": "Hardware Kit, size 080", "category": "Hardware", "spec": "Mounting bolts, washers, and gasket set for size 080 housing", "unit_cost": 14.0, "lead_time_days": 3},
+  {"part_no": "ACT-LIN-10K", "name": "Electric Linear Actuator 10 kN, 300 mm stroke", "category": "Actuators", "spec": "Complete unit: ball-screw linear actuator, 10 kN continuous thrust, 300 mm stroke, up to 100 mm/s, integrated 1.5 kW servo motor, IP65", "unit_cost": 1450.0, "lead_time_days": 28},
+  {"part_no": "ACT-LIN-25K", "name": "Electric Linear Actuator 25 kN, 500 mm stroke", "category": "Actuators", "spec": "Complete unit: ball-screw linear actuator, 25 kN continuous thrust, 500 mm stroke, up to 80 mm/s, integrated 2.2 kW servo motor, IP65", "unit_cost": 2350.0, "lead_time_days": 35},
+  {"part_no": "ACT-LIN-50K-HD", "name": "Heavy-Duty Linear Actuator 50 kN, 800 mm stroke", "category": "Actuators", "spec": "Complete unit: roller-screw actuator for heavy outdoor duty, 50 kN continuous thrust, 800 mm stroke, up to 60 mm/s, integrated 4.0 kW servo motor, holding brake, IP66", "unit_cost": 4200.0, "lead_time_days": 42},
+  {"part_no": "ACT-ROT-2K", "name": "Rotary Servo Actuator 2,000 Nm", "category": "Actuators", "spec": "Complete unit: servo motor with integrated planetary stage, 2,000 Nm continuous output torque, hollow output shaft, IP65", "unit_cost": 2900.0, "lead_time_days": 35}
+]

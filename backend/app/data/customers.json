@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cust-nordwind",
+    "name": "Nordwind Automation GmbH",
+    "contact_name": "Lukas Hartmann",
+    "email": "l.hartmann@nordwind-automation.de",
+    "phone": "+49 40 555 0142",
+    "city": "Hamburg",
+    "country": "Germany",
+    "industry": "Packaging & Conveyor Systems",
+    "notes": "Long-standing account. Prefers EN-GJL-250 cast iron housings. Price-sensitive on volume orders."
+  },
+  {
+    "id": "cust-helios",
+    "name": "Helios Packaging Solutions",
+    "contact_name": "Anna Berg",
+    "email": "anna.berg@heliospack.se",
+    "phone": "+46 8 555 0199",
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "industry": "Packaging Machinery",
+    "notes": ""
+  },
+  {
+    "id": "cust-meridian",
+    "name": "Meridian Robotics AB",
+    "contact_name": "Johan Eklund",
+    "email": "j.eklund@meridianrobotics.se",
+    "phone": "+46 31 555 0120",
+    "city": "Malmo",
+    "country": "Sweden",
+    "industry": "Robotics & Automation",
+    "notes": "New account, onboarded 2026-09."
+  },
+  {
+    "id": "cust-dockside",
+    "name": "Dockside Cranes Ltd",
+    "contact_name": "Priya Shah",
+    "email": "p.shah@docksidecranes.co.uk",
+    "phone": "+44 151 555 0177",
+    "city": "Liverpool",
+    "country": "United Kingdom",
+    "industry": "Port & Marine Equipment",
+    "notes": "Evaluating suppliers for a new product line. No orders yet."
+  },
+  {
+    "id": "cust-baltic",
+    "name": "Baltic Line Systems",
+    "contact_name": "Elena Ozola",
+    "email": "e.ozola@balticline.lv",
+    "phone": "+371 6 555 0133",
+    "city": "Riga",
+    "country": "Latvia",
+    "industry": "Food & Beverage Bottling",
+    "notes": "Repeat customer, good payment history."
+  }
+]

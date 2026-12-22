@@ -1,0 +1,22 @@
+# Secrets - never commit
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / build output
+node_modules/
+dist/
+
+# Local backups and editor/OS files
+*.orig
+.DS_Store
+.idea/
+.vscode/
+_to_delete/

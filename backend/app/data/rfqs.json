@@ -1,0 +1,83 @@
+[
+  {
+    "id": "rfq-001",
+    "customer_id": "cust-nordwind",
+    "subject": "RFQ - Right-Angle Gearboxes for Conveyor Retrofit (Qty 40)",
+    "received_at": "2026-12-10T09:14:00",
+    "due_by": "2026-12-16",
+    "email_from": "Lukas Hartmann <l.hartmann@nordwind-automation.de>",
+    "email_body": "Dear PrecisionMotion Team,\n\nWe are retrofitting a packaging line at our Hamburg facility and need 40x right-angle gearboxes to replace an obsolete unit from a previous supplier.\n\nKey requirements:\n- Continuous output torque: approx. 450 Nm\n- Input: standard 1500 rpm servo motor (we can supply the motor coupling spec if needed)\n- Output speed: approx. 70-80 rpm\n- Mounting interface: must match our existing frame - see the attached drawing (NWA-GB-114 Rev C) for the flange and shaft interface\n- Housing: IP65, suitable for a dusty production environment\n- Ambient temperature: up to 40 degrees C\n\nWe are working toward a planned shutdown window and would need the first batch delivered within 7 weeks of order confirmation. Target unit price is around EUR 480, but we are open to discussing based on your recommended configuration.\n\nCould you please review the attached drawing and send us a quotation with BOM, pricing, and lead time?\n\nBest regards,\nLukas Hartmann\nMechanical Engineering Lead\nNordwind Automation GmbH",
+    "attachment": "nordwind-gearbox-drawing.png",
+    "attachment_label": "NWA-GB-114 Rev C - Gearbox Output Interface",
+    "quantity": 40,
+    "status": "new",
+    "analysis": null,
+    "quote_id": null
+  },
+  {
+    "id": "rfq-002",
+    "customer_id": "cust-helios",
+    "subject": "Quote request - small planetary gearboxes",
+    "received_at": "2026-12-11T11:02:00",
+    "due_by": "2026-12-17",
+    "email_from": "Anna Berg <anna.berg@heliospack.se>",
+    "email_body": "Hello,\n\nWe need 10 planetary gearboxes (ratio around 20:1) for a labeling machine upgrade. Compact size is preferred, and low backlash is important for indexing accuracy.\n\nCould you send pricing and lead time? We would like to receive the units within 5 weeks.\n\nThanks,\nAnna",
+    "attachment": null,
+    "attachment_label": null,
+    "quantity": 10,
+    "status": "new",
+    "analysis": null,
+    "quote_id": null
+  },
+  {
+    "id": "rfq-003",
+    "customer_id": "cust-meridian",
+    "subject": "Servo motor replacement - urgent",
+    "received_at": "2026-12-12T08:30:00",
+    "due_by": "2026-12-13",
+    "email_from": "Johan Eklund <j.eklund@meridianrobotics.se>",
+    "email_body": "Hi,\n\nOne of our servo motors failed on a robot cell (0.4kW, 3000rpm, 230V unit). We need 6 replacement units as spares to avoid this happening again, plus we'd like confirmation this can ship fast.\n\nCan you confirm availability and the fastest possible delivery?\n\nJohan",
+    "attachment": null,
+    "attachment_label": null,
+    "quantity": 6,
+    "status": "new",
+    "analysis": null,
+    "quote_id": null
+  },
+  {
+    "id": "rfq-004",
+    "customer_id": "cust-dockside",
+    "subject": "Industrial actuator inquiry - crane boom lift",
+    "received_at": "2026-12-09T15:45:00",
+    "due_by": "2026-12-19",
+    "email_from": "Priya Shah <p.shah@docksidecranes.co.uk>",
+    "email_body": "We're evaluating actuators for a new boom-lift mechanism on one of our harbor cranes. Looking for something in the heavy-duty range - can you share your actuator product range and typical lead times for a custom load case? Happy to set up a call.\n\nPriya",
+    "attachment": null,
+    "attachment_label": null,
+    "quantity": 2,
+    "status": "new",
+    "analysis": null,
+    "quote_id": null
+  },
+  {
+    "id": "rfq-005",
+    "customer_id": "cust-baltic",
+    "subject": "Servo actuator order - bottling line",
+    "received_at": "2026-12-02T10:00:00",
+    "due_by": "2026-12-05",
+    "email_from": "Elena Ozola <e.ozola@balticline.lv>",
+    "email_body": "Hello,\n\nFollowing our call, please find below the confirmed scope for the bottling line drive upgrade: 12x servo motor and gearbox sets, ratio 15:1, matching the spec sheet we discussed. Please send the formal quote for our purchasing team.\n\nBest,\nElena",
+    "attachment": null,
+    "attachment_label": null,
+    "quantity": 12,
+    "status": "draft",
+    "analysis": {
+      "summary": "Customer confirmed a repeat order of 12 servo motor and gearbox sets at ratio 15:1, matching a previously agreed specification.",
+      "items": [
+        {"parameter": "Quantity", "value": "12", "unit": "units", "source": "email", "evidence": "12x servo motor and gearbox sets", "confidence": 0.95, "note": ""},
+        {"parameter": "Reduction ratio", "value": "15:1", "unit": "", "source": "email", "evidence": "ratio 15:1, matching the spec sheet we discussed", "confidence": 0.9, "note": ""}
+      ]
+    },
+    "quote_id": "q-001"
+  }
+]
